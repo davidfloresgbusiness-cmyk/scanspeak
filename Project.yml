@@ -1,0 +1,29 @@
+name: ScanSpeak
+options:
+  bundleIdPrefix: com.davidflores.scanspeak
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  ScanSpeak:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: ScanSpeak
+        UILaunchScreen: {}
+        NSCameraUsageDescription: "ScanSpeak reads text in front of the camera and shows you what it finds."
+        UIBackgroundModes: []
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.davidflores.scanspeak
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        DEVELOPMENT_TEAM: "$(DEVELOPMENT_TEAM)"
+        CODE_SIGN_STYLE: Automatic
